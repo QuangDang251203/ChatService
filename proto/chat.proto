@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+package proto;
+
+option go_package = "chatService/proto;proto";
+
+message SendMessageRequest {
+  int64 room_id = 1;
+  string content = 2;
+}
+
+message SendMessageResponse {
+  int64 message_id = 1;
+  string status = 2;
+}
+
+message JoinRoomRequest {
+  int64 room_id = 1;
+}
+
+message Message {
+  int64 id = 1;
+  int64 room_id = 2;
+  int64 user_id = 3;
+  string content = 4;
+  string created_at = 5;
+}
+
+service ChatService {
+  rpc SendMessage(SendMessageRequest) returns (SendMessageResponse);
+  rpc JoinRoom(JoinRoomRequest) returns (stream Message);
+}

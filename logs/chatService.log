@@ -1,0 +1,103 @@
+{"level":"INFO","time":"2025-09-16T09:13:09.688+0700","caller":"server/main.go:27","msg":"Application started","port":"8080"}
+{"level":"DEBUG","time":"2025-09-16T17:13:54.137+0700","caller":"user/service.go:41","msg":"register attempt","username":"alice"}
+{"level":"INFO","time":"2025-09-16T17:13:54.272+0700","caller":"user/service.go:80","msg":"user created","id":1,"username":"alice"}
+{"level":"ERROR","time":"2025-09-17T09:40:41.250+0700","caller":"http/middleware.go:31","msg":"jwt validate failed","error":"token signature is invalid: signature is invalid","stacktrace":"chatService/internal/interfaces/http.RegisterRoutes.AuthMiddleware.func4\n\t/home/quang/Documents/Golang/chatService/internal/interfaces/http/middleware.go:31\nnet/http.HandlerFunc.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2322\nnet/http.(*ServeMux).ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2861\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3340\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2109"}
+{"level":"WARN","time":"2025-09-17T09:44:14.217+0700","caller":"room/service.go:59","msg":"auto-add creator to room failed","room_id":1,"user_id":1,"error":"pq: relation \"room_members\" does not exist"}
+{"level":"DEBUG","time":"2025-09-17T09:48:58.818+0700","caller":"user/service.go:41","msg":"register attempt","username":"peter"}
+{"level":"INFO","time":"2025-09-17T09:48:58.944+0700","caller":"user/service.go:80","msg":"user created","id":2,"username":"peter"}
+{"level":"ERROR","time":"2025-09-17T10:01:59.030+0700","caller":"room/service.go:92","msg":"isMember check failed","room_id":1,"user_id":2,"error":"pq: relation \"room_members\" does not exist","stacktrace":"chatService/internal/app/room.(*Service).Join\n\t/home/quang/Documents/Golang/chatService/internal/app/room/service.go:92\nchatService/internal/interfaces/http.(*RoomHandler).Join\n\t/home/quang/Documents/Golang/chatService/internal/interfaces/http/room_handler.go:97\nchatService/internal/interfaces/http.RegisterRoutes.func2\n\t/home/quang/Documents/Golang/chatService/internal/interfaces/http/routes.go:46\nnet/http.HandlerFunc.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2322\nchatService/internal/interfaces/http.RegisterRoutes.AuthMiddleware.func5\n\t/home/quang/Documents/Golang/chatService/internal/interfaces/http/middleware.go:38\nnet/http.HandlerFunc.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2322\nnet/http.(*ServeMux).ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2861\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3340\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2109"}
+{"level":"ERROR","time":"2025-09-17T10:01:59.030+0700","caller":"http/room_handler.go:104","msg":"join room failed","error":"pq: relation \"room_members\" does not exist","stacktrace":"chatService/internal/interfaces/http.(*RoomHandler).Join\n\t/home/quang/Documents/Golang/chatService/internal/interfaces/http/room_handler.go:104\nchatService/internal/interfaces/http.RegisterRoutes.func2\n\t/home/quang/Documents/Golang/chatService/internal/interfaces/http/routes.go:46\nnet/http.HandlerFunc.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2322\nchatService/internal/interfaces/http.RegisterRoutes.AuthMiddleware.func5\n\t/home/quang/Documents/Golang/chatService/internal/interfaces/http/middleware.go:38\nnet/http.HandlerFunc.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2322\nnet/http.(*ServeMux).ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2861\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3340\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2109"}
+{"level":"INFO","time":"2025-09-17T10:21:14.067+0700","caller":"room/service.go:103","msg":"user joined room","room_id":2,"user_id":2}
+{"level":"INFO","time":"2025-09-17T11:15:45.314+0700","caller":"room/service.go:107","msg":"user joined room","room_id":3,"user_id":1}
+{"level":"INFO","time":"2025-09-17T11:21:25.224+0700","caller":"room/service.go:107","msg":"user joined room","room_id":3,"user_id":1}
+{"level":"INFO","time":"2025-09-17T15:06:49.180+0700","caller":"http/room_handler.go:124","msg":"users listed successfully"}
+{"level":"INFO","time":"2025-09-17T15:07:07.991+0700","caller":"http/room_handler.go:124","msg":"users listed successfully"}
+{"level":"WARN","time":"2025-09-17T15:14:09.278+0700","caller":"room/service.go:79","msg":"Get list user fail","error":"no users found in room 4"}
+{"level":"ERROR","time":"2025-09-17T15:14:09.278+0700","caller":"http/room_handler.go:118","msg":"failed to list users","error":"no users found in room 4","stacktrace":"chatService/internal/interfaces/http.(*RoomHandler).ListUser\n\t/home/quang/Documents/Golang/chatService/internal/interfaces/http/room_handler.go:118\nchatService/internal/interfaces/http.RegisterRoutes.func2\n\t/home/quang/Documents/Golang/chatService/internal/interfaces/http/routes.go:58\nnet/http.HandlerFunc.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2322\nchatService/internal/interfaces/http.RegisterRoutes.AuthMiddleware.func5\n\t/home/quang/Documents/Golang/chatService/internal/interfaces/http/middleware.go:38\nnet/http.HandlerFunc.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2322\nnet/http.(*ServeMux).ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2861\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3340\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2109"}
+{"level":"INFO","time":"2025-09-18T09:30:02.004+0700","caller":"message/service.go:108","msg":"message sent","id":1,"room_id":2,"user_id":1}
+{"level":"INFO","time":"2025-09-18T09:30:02.004+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T09:49:42.128+0700","caller":"message/service.go:108","msg":"message sent","id":2,"room_id":2,"user_id":1}
+{"level":"INFO","time":"2025-09-18T09:49:42.128+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"ERROR","time":"2025-09-18T09:58:49.157+0700","caller":"http/middleware.go:31","msg":"jwt validate failed","error":"token is malformed: token contains an invalid number of segments","stacktrace":"chatService/internal/interfaces/http.RegisterRoutes.AuthMiddleware.func5\n\t/home/quang/Documents/Golang/chatService/internal/interfaces/http/middleware.go:31\nnet/http.HandlerFunc.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2322\nnet/http.(*ServeMux).ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2861\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3340\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2109"}
+{"level":"INFO","time":"2025-09-18T11:21:20.185+0700","caller":"message/service.go:108","msg":"message sent","id":3,"room_id":2,"user_id":2}
+{"level":"INFO","time":"2025-09-18T11:21:20.185+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T11:21:43.702+0700","caller":"message/service.go:121","msg":"history served from redis cache","room_id":2,"count":1}
+{"level":"INFO","time":"2025-09-18T11:22:41.327+0700","caller":"message/service.go:108","msg":"message sent","id":4,"room_id":2,"user_id":2}
+{"level":"INFO","time":"2025-09-18T11:22:41.327+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T11:22:44.868+0700","caller":"message/service.go:121","msg":"history served from redis cache","room_id":2,"count":2}
+{"level":"INFO","time":"2025-09-18T11:24:14.048+0700","caller":"message/service.go:108","msg":"message sent","id":5,"room_id":2,"user_id":1}
+{"level":"INFO","time":"2025-09-18T11:24:14.048+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T11:24:24.468+0700","caller":"message/service.go:121","msg":"history served from redis cache","room_id":2,"count":3}
+{"level":"INFO","time":"2025-09-18T11:26:04.889+0700","caller":"message/service.go:108","msg":"message sent","id":6,"room_id":2,"user_id":2}
+{"level":"INFO","time":"2025-09-18T11:26:04.889+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T11:26:30.120+0700","caller":"message/service.go:108","msg":"message sent","id":7,"room_id":2,"user_id":1}
+{"level":"INFO","time":"2025-09-18T11:26:30.120+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T11:26:57.041+0700","caller":"message/service.go:121","msg":"history served from redis cache","room_id":2,"count":5}
+{"level":"INFO","time":"2025-09-18T11:31:24.157+0700","caller":"message/service.go:108","msg":"message sent","id":8,"room_id":3,"user_id":1}
+{"level":"INFO","time":"2025-09-18T11:31:24.157+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"ERROR","time":"2025-09-18T14:10:50.777+0700","caller":"http/message_handler.go:94","msg":"send message failed","roomID":3,"userID":1,"error":"user is not a member of this room","stacktrace":"chatService/internal/interfaces/http.(*MessageHandler).SendMessage\n\t/home/quang/Documents/Golang/chatService/internal/interfaces/http/message_handler.go:94\nchatService/internal/interfaces/http.RegisterRoutes.func2\n\t/home/quang/Documents/Golang/chatService/internal/interfaces/http/routes.go:58\nnet/http.HandlerFunc.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2322\nchatService/internal/interfaces/http.RegisterRoutes.AuthMiddleware.func5\n\t/home/quang/Documents/Golang/chatService/internal/interfaces/http/middleware.go:38\nnet/http.HandlerFunc.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2322\nnet/http.(*ServeMux).ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2861\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3340\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2109"}
+{"level":"INFO","time":"2025-09-18T14:13:05.672+0700","caller":"message/service.go:131","msg":"history served from redis cache","room_id":2,"count":5}
+{"level":"INFO","time":"2025-09-18T16:12:18.485+0700","caller":"message/service.go:118","msg":"message sent","id":9,"room_id":2,"user_id":1}
+{"level":"INFO","time":"2025-09-18T16:12:18.485+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T16:12:49.759+0700","caller":"message/service.go:118","msg":"message sent","id":10,"room_id":2,"user_id":1}
+{"level":"INFO","time":"2025-09-18T16:12:49.759+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T16:35:58.083+0700","caller":"message/service.go:118","msg":"message sent","id":11,"room_id":2,"user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.083+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T16:35:58.143+0700","caller":"message/service.go:118","msg":"message sent","id":12,"room_id":2,"user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.143+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T16:35:58.171+0700","caller":"message/service.go:118","msg":"message sent","id":13,"room_id":2,"user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.172+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T16:35:58.198+0700","caller":"message/service.go:118","msg":"message sent","id":14,"room_id":2,"user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.198+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T16:35:58.224+0700","caller":"message/service.go:118","msg":"message sent","id":15,"room_id":2,"user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.225+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T16:35:58.245+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.266+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.283+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.305+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.322+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.338+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.354+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.369+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.388+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.406+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.423+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.442+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.464+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.487+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.511+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.533+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.554+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.578+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.602+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.627+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.650+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.675+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.697+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.719+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.742+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.760+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.781+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.805+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.828+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.851+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.875+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.898+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.924+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.948+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.971+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:58.994+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:59.020+0700","caller":"message/service.go:118","msg":"message sent","id":16,"room_id":2,"user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:59.020+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T16:35:59.039+0700","caller":"message/service.go:118","msg":"message sent","id":17,"room_id":2,"user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:59.039+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T16:35:59.062+0700","caller":"message/service.go:118","msg":"message sent","id":18,"room_id":2,"user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:59.062+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T16:35:59.085+0700","caller":"message/service.go:118","msg":"message sent","id":19,"room_id":2,"user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:59.085+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T16:35:59.102+0700","caller":"message/service.go:118","msg":"message sent","id":20,"room_id":2,"user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:59.103+0700","caller":"http/message_handler.go:99","msg":"message created"}
+{"level":"INFO","time":"2025-09-18T16:35:59.117+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:59.135+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:59.149+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
+{"level":"INFO","time":"2025-09-18T16:35:59.164+0700","caller":"message/service.go:83","msg":"rate limited","user_id":1}
